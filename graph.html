@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA Space Apps Challenge: The Winner's Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .kpi-card {
+            background-color: #003F5C;
+            color: white;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .kpi-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .kpi-number {
+            font-size: 3rem;
+            font-weight: 900;
+            line-height: 1;
+            color: #FFA600;
+        }
+        .kpi-label {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+        .flow-step {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+            position: relative;
+            padding: 1rem;
+        }
+        .flow-arrow {
+            color: #A05195;
+            font-size: 2rem;
+            margin: 0 0.5rem;
+        }
+        .flow-icon {
+            font-size: 2.5rem;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+            color: #F95D6A;
+        }
+        .tech-pill {
+            display: inline-block;
+            background-color: #2F4B7C;
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin: 0.25rem;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-[#003F5C] mb-2">A Strategic Blueprint for NASA Space Apps by Ayushman</h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">An infographic distilling the data-driven patterns and proven strategies for becoming a Global Winner in the world's largest hackathon.</p>
+        </header>
+
+        <main>
+            <section id="scale" class="mb-16">
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                    <h2 class="text-3xl font-bold text-center mb-8 text-[#003F5C]">The Scale of a Global Phenomenon</h2>
+                    <p class="text-center text-gray-600 max-w-2xl mx-auto mb-10">The NASA Space Apps Challenge has seen exponential growth, transforming into a massive global event. This scale means competition is fierce, and only the most polished, impactful projects rise to the top.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                        <div class="kpi-card">
+                            <div class="kpi-number">93k+</div>
+                            <div class="kpi-label">Participants in 2024</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-number">10k-</div>
+                            <div class="kpi-label">Projects Submitted in 2024</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-number">163+</div>
+                            <div class="kpi-label">Countries & Territories</div>
+                        </div>
+                        <div class="kpi-card">
+                            <div class="kpi-number">10</div>
+                            <div class="kpi-label">Global Winners</div>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="participantGrowthChart"></canvas>
+                    </div>
+                    <p class="text-center text-gray-600 mt-4">The chart above illustrates the dramatic rise in participation from 2012 to 2024, highlighting the increasing competitiveness of the challenge.</p>
+                </div>
+            </section>
+
+            <section id="path" class="mb-16">
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                    <h2 class="text-3xl font-bold text-center mb-8 text-[#003F5C]">The Path to Victory: A Multi-Stage Journey</h2>
+                    <p class="text-center text-gray-600 max-w-2xl mx-auto mb-10">Becoming a Global Winner is a marathon, not a sprint. The journey unfolds over several months, with each phase demanding a strategic focus.</p>
+                    <div class="flex flex-col md:flex-row justify-center items-center flex-wrap">
+                        <div class="flow-step">
+                            <div class="flow-icon">📝</div>
+                            <h3 class="font-bold">Phase 1</h3>
+                            <p class="text-sm">Registration & Team Formation (Jul-Aug)</p>
+                        </div>
+                        <div class="hidden md:block flow-arrow">→</div>
+                        <div class="flow-step">
+                            <div class="flow-icon">🎯</div>
+                            <h3 class="font-bold">Phase 2</h3>
+                            <p class="text-sm">Challenge Release & Planning (Aug-Sep)</p>
+                        </div>
+                        <div class="hidden md:block flow-arrow">→</div>
+                        <div class="flow-step">
+                            <div class="flow-icon">💻</div>
+                            <h3 class="font-bold">Phase 3</h3>
+                            <p class="text-sm">The 48-Hour Hackathon (Oct)</p>
+                        </div>
+                        <div class="hidden md:block flow-arrow">→</div>
+                        <div class="flow-step">
+                            <div class="flow-icon">⚖️</div>
+                            <h3 class="font-bold">Phase 4</h3>
+                            <p class="text-sm">The Judging Gauntlet (Local & Global)</p>
+                        </div>
+                        <div class="hidden md:block flow-arrow">→</div>
+                        <div class="flow-step">
+                            <div class="flow-icon">🏆</div>
+                            <h3 class="font-bold">The Reward</h3>
+                            <p class="text-sm">Global Recognition & Celebration</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="criteria" class="mb-16">
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h2 class="text-3xl font-bold mb-4 text-[#003F5C]">Decoding the Judging Rubric</h2>
+                            <p class="text-gray-600 mb-4">Success is measured against five core criteria. A winning project must excel across the board, demonstrating not just a good idea, but a well-executed, impactful, and masterfully communicated solution. Presentation is the great multiplier that elevates every other aspect of your project.</p>
+                            <ul class="list-none space-y-2">
+                                <li><strong class="text-[#665191]">Impact:</strong> Does it solve a big, important problem?</li>
+                                <li><strong class="text-[#A05195]">Creativity:</strong> Is the approach new and innovative?</li>
+                                <li><strong class="text-[#D45087]">Validity:</strong> Is it scientifically and technically sound?</li>
+                                <li><strong class="text-[#F95D6A]">Relevance:</strong> Does it directly answer the challenge?</li>
+                                <li><strong class="text-[#FF7C43]">Presentation:</strong> How well is the story told?</li>
+                            </ul>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="judgingCriteriaChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="archetypes" class="mb-16">
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                    <h2 class="text-3xl font-bold text-center mb-8 text-[#003F5C]">The Four Winning Formulas</h2>
+                    <p class="text-center text-gray-600 max-w-2xl mx-auto mb-10">Analysis of past winners reveals four dominant project archetypes. The most successful projects often identify a primary archetype and blend it with elements from a secondary one to create a deeper, more novel solution.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                        <div class="chart-container">
+                            <canvas id="archetypeDistributionChart"></canvas>
+                        </div>
+                        <div class="space-y-4">
+                            <div>
+                                <h3 class="font-bold text-lg text-[#003F5C]">1. The Data-Driven Tool</h3>
+                                <p class="text-gray-600">Transforms complex NASA data into actionable insights for a specific audience (e.g., farmers, scientists).</p>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-[#665191]">2. The Advanced AI/ML Model</h3>
+                                <p class="text-gray-600">Features a sophisticated algorithm for prediction, classification, or signal processing as its core innovation.</p>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-[#D45087]">3. The Educational Platform</h3>
+                                <p class="text-gray-600">Uses games, simulations, or interactive curricula to teach complex science to a non-expert audience.</p>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-[#FF7C43]">4. The Immersive Storytelling Experience</h3>
+                                <p class="text-gray-600">Fuses art, design, and technology to create a compelling narrative experience about science or data.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="team" class="mb-16">
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                    <h2 class="text-3xl font-bold text-center mb-8 text-[#003F5C]">Anatomy of a Champion Team</h2>
+                    <p class="text-center text-gray-600 max-w-2xl mx-auto mb-10">The right team is a "micro-startup" with a balanced, multidisciplinary skill set. Success is a team sport.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                        <div>
+                            <h3 class="font-bold text-xl text-center mb-4">Ideal Team Composition</h3>
+                            <div class="chart-container" style="height: 250px;">
+                                <canvas id="teamSizeChart"></canvas>
+                            </div>
+                             <p class="text-center text-gray-600 mt-4">Winning teams typically have 4-6 members, allowing for diverse roles without sacrificing agility.</p>
+                            <div class="flex justify-around mt-6 text-center">
+                                <div><div class="text-4xl">💻</div><div class="font-semibold">Developer</div></div>
+                                <div><div class="text-4xl">🎨</div><div class="font-semibold">Designer</div></div>
+                                <div><div class="text-4xl">🔬</div><div class="font-semibold">Scientist</div></div>
+                                <div><div class="text-4xl">📈</div><div class="font-semibold">PM/Lead</div></div>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-center mb-4">The Champion's Toolkit</h3>
+                            <p class="text-center text-gray-600 mb-6">Winning projects consistently leverage a powerful and modern technology stack.</p>
+                            <div class="text-center">
+                                <div class="tech-pill">React</div>
+                                <div class="tech-pill">Three.js</div>
+                                <div class="tech-pill">Python</div>
+                                <div class="tech-pill">Flask</div>
+                                <div class="tech-pill">PyTorch</div>
+                                <div class="tech-pill">OpenAI API</div>
+                                <div class="tech-pill">Figma</div>
+                                <div class="tech-pill">Vercel</div>
+                                <div class="tech-pill">NASA Open Data</div>
+                                <div class="tech-pill">NASA Earthdata</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="blueprint" class="mb-16">
+                <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                    <h2 class="text-3xl font-bold text-center mb-8 text-[#003F5C]">The 48-Hour Execution Blueprint</h2>
+                    <p class="text-center text-gray-600 max-w-2xl mx-auto mb-10">Time is your most valuable resource. A structured plan for the hackathon weekend separates the winners from the rest.</p>
+                    <div class="flex flex-col md:flex-row justify-between items-start text-center space-y-8 md:space-y-0 md:space-x-4">
+                        <div class="w-full md:w-1/3">
+                            <div class="p-4 border-2 border-[#665191] rounded-lg h-full">
+                                <h3 class="font-bold text-lg text-[#665191]">Hours 1-4: Strategize</h3>
+                                <p class="text-sm text-gray-600">Ideate, define your Minimum Viable Product (MVP), and create a list of "stretch goals". Scope is everything.</p>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/3">
+                            <div class="p-4 border-2 border-[#D45087] rounded-lg h-full">
+                                <h3 class="font-bold text-lg text-[#D45087]">Hours 5-40: Build</h3>
+                                <p class="text-sm text-gray-600">Execute on your MVP using agile sprints. Use version control from the start. Focus on the core functionality.</p>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/3">
+                            <div class="p-4 border-2 border-[#FFA600] rounded-lg h-full">
+                                <h3 class="font-bold text-lg text-[#FFA600]">Hours 41-48: Polish</h3>
+                                <p class="text-sm text-gray-600">STOP coding new features. Focus entirely on presentation: refine the UI, record the demo, and build a compelling project page.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="text-center mt-12 text-gray-500">
+            <p>Infographic created based on the "NASA Space Apps Challenge: A Strategic Blueprint for Global Winners" research document.</p>
+            <p>This is an independent analysis and not an official NASA publication.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const brilliantBluesPalette = {
+            darkBlue: '#003F5C',
+            mediumBlue: '#2F4B7C',
+            purple1: '#665191',
+            purple2: '#A05195',
+            magenta: '#D45087',
+            pink: '#F95D6A',
+            orange: '#FF7C43',
+            yellow: '#FFA600'
+        };
+
+        const wrapLabel = (label, maxWidth = 16) => {
+            if (label.length <= maxWidth) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).trim().length > maxWidth) {
+                    lines.push(currentLine.trim());
+                    currentLine = word;
+                } else {
+                    currentLine = (currentLine + ' ' + word).trim();
+                }
+            }
+            if (currentLine) {
+                lines.push(currentLine.trim());
+            }
+            return lines;
+        };
+        
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+
+        const defaultChartOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    labels: {
+                        color: '#4b5563',
+                        font: {
+                            family: "'Inter', sans-serif"
+                        }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    ticks: { color: '#4b5563' },
+                    grid: { color: '#e5e7eb' }
+                },
+                x: {
+                    ticks: { color: '#4b5563' },
+                    grid: { display: false }
+                }
+            }
+        };
+
+        const participantGrowthCtx = document.getElementById('participantGrowthChart').getContext('2d');
+        new Chart(participantGrowthCtx, {
+            type: 'line',
+            data: {
+                labels: ['2012', '2014', '2016', '2018', '2020', '2022', '2024'],
+                datasets: [{
+                    label: 'Registered Participants',
+                    data: [2004, 8192, 15340, 18000, 26185, 31561, 93520],
+                    backgroundColor: 'rgba(249, 93, 106, 0.2)',
+                    borderColor: brilliantBluesPalette.pink,
+                    tension: 0.4,
+                    fill: true,
+                }]
+            },
+            options: defaultChartOptions
+        });
+
+        const judgingCriteriaCtx = document.getElementById('judgingCriteriaChart').getContext('2d');
+        new Chart(judgingCriteriaCtx, {
+            type: 'radar',
+            data: {
+                labels: ['Impact', 'Creativity', 'Validity', 'Relevance', 'Presentation'],
+                datasets: [{
+                    label: 'Ideal Project Score',
+                    data: [10, 9, 10, 9, 10],
+                    backgroundColor: 'rgba(160, 81, 149, 0.2)',
+                    borderColor: brilliantBluesPalette.purple2,
+                    pointBackgroundColor: brilliantBluesPalette.purple2,
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: brilliantBluesPalette.purple2
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                },
+                scales: {
+                    r: {
+                        angleLines: { color: '#e5e7eb' },
+                        grid: { color: '#e5e7eb' },
+                        pointLabels: {
+                            color: '#1f2937',
+                            font: { size: 14, weight: '600', family: "'Inter', sans-serif" }
+                        },
+                        ticks: {
+                            backdropColor: 'transparent',
+                            color: '#6b7280'
+                        },
+                        suggestedMin: 0,
+                        suggestedMax: 10
+                    }
+                }
+            }
+        });
+
+        const archetypeDistributionCtx = document.getElementById('archetypeDistributionChart').getContext('2d');
+        new Chart(archetypeDistributionCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Data-Driven Tool', 'Advanced AI/ML Model', 'Educational Platform', 'Immersive Storytelling'],
+                datasets: [{
+                    label: 'Winning Project Archetypes',
+                    data: [40, 25, 20, 15],
+                    backgroundColor: [
+                        brilliantBluesPalette.darkBlue,
+                        brilliantBluesPalette.purple1,
+                        brilliantBluesPalette.magenta,
+                        brilliantBluesPalette.orange
+                    ],
+                    borderColor: '#fff',
+                    borderWidth: 2,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            color: '#4b5563',
+                            font: { family: "'Inter', sans-serif" }
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+        
+        const teamSizeCtx = document.getElementById('teamSizeChart').getContext('2d');
+        new Chart(teamSizeCtx, {
+            type: 'bar',
+            data: {
+                labels: ['1-3 Members', '4-6 Members'],
+                datasets: [{
+                    label: 'Likelihood of Winning',
+                    data: [20, 80],
+                    backgroundColor: [brilliantBluesPalette.mediumBlue, brilliantBluesPalette.pink],
+                    borderRadius: 4,
+                }]
+            },
+            options: {
+                 ...defaultChartOptions,
+                 indexAxis: 'y',
+                 scales: {
+                    x: {
+                        ticks: { color: '#4b5563' },
+                        grid: { color: '#e5e7eb' }
+                    },
+                    y: {
+                        ticks: { color: '#4b5563' },
+                        grid: { display: false }
+                    }
+                },
+                 plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                 }
+            }
+        });
+
+    </script>
+</body>
+</html>
